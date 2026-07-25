@@ -1,14 +1,19 @@
-import { RegistrationForm } from '@features/registrationForm/ui/RegistrationForm';
 import styles from './MainPage.module.css';
-import { SubscriptionWizard } from '@features/subscriptionWizard/ui/SubscriptionWizard';
+import { ClickTimer } from '@features/ClickTimer/ClickTimer';
+import { DebouncedLogger } from '@features/DebouncedLogger/DebouncedLogger';
+import { FocusTracker } from '@features/FocusTracker/FocusTracker';
+import { PreviousInput } from '@features/PreviousInput/PreviousInput';
+import { WebSocketLogger } from '@features/WebSocketLogger/WebSocketLogger';
 
 export const MainPage = () => {
 
   return (
     <div className={styles.pageWrapper}>
-      <h1 className={styles.header}>Регистрация пользователя</h1>
-        <RegistrationForm />
-        <SubscriptionWizard />
+      <ClickTimer />
+      <PreviousInput />
+      <FocusTracker />
+      <DebouncedLogger />
+      <WebSocketLogger />
     </div>
   );
 };
