@@ -14,3 +14,7 @@
   flex-direction: row;
   gap: 12px
 }
+
+.inputClass {
+  width: 147px;
+}

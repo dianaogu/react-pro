@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import styles from "./WebSocketLogger.module.css";
+import styles from "./refExamples.module.css";
 
 export const WebSocketLogger = () => {
     const socketRef = useRef<WebSocket | null>(null);
