@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import styles from "./DebouncedLogger.module.css";
+import styles from "./refExamples.module.css";
 
 export const DebouncedLogger = () => {
     const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);

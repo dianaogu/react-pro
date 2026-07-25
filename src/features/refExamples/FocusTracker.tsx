@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import styles from "./FocusTracker.module.css";
+import styles from "./refExamples.module.css";
 
 export const FocusTracker = () => {
     const firstInputRef = useRef<HTMLInputElement>(null);
@@ -27,9 +27,9 @@ export const FocusTracker = () => {
     };
 
     return (
-        <div className={styles.mainContainer}>
+        <div className={styles.container}>
             3 задача - Focus Tracker
-            <div className={styles.container}>
+            <div className={styles.rowContainer}>
                 <input ref={firstInputRef} onFocus={handleFocus} />
 
                 <input ref={secondInputRef} onFocus={handleFocus} />

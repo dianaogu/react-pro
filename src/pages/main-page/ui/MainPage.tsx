@@ -1,9 +1,9 @@
 import styles from './MainPage.module.css';
-import { ClickTimer } from '@features/ClickTimer/ClickTimer';
-import { DebouncedLogger } from '@features/DebouncedLogger/DebouncedLogger';
-import { FocusTracker } from '@features/FocusTracker/FocusTracker';
-import { PreviousInput } from '@features/PreviousInput/PreviousInput';
-import { WebSocketLogger } from '@features/WebSocketLogger/WebSocketLogger';
+import { ClickTimer } from '@features/refExamples/ClickTimer';
+import { DebouncedLogger } from '@features/refExamples/DebouncedLogger';
+import { FocusTracker } from '@features/refExamples/FocusTracker';
+import { PreviousInput } from '@features/refExamples/PreviousInput';
+import { WebSocketLogger } from '@features/refExamples/WebSocketLogger';
 
 export const MainPage = () => {
 
